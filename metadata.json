@@ -1,0 +1,6 @@
+{
+  "name": "GRAFT: West Yorkshire",
+  "description": "Design reference and mock landing page prototype for GRAFT: West Yorkshire, a narrative RPG by infin8 set in Bingley, Saltaire, Bradford and Leeds. Placeholder data only; not connected to a backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
